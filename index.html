@@ -8,6 +8,15 @@
 <meta property="og:title" content="구희빈 수석실장 · Find your own color">
 <meta property="og:description" content="S웨딩 · 7년차 서울·경기 동행 웨딩플래너 · 1:1 방문 상담 안내 및 실제 신랑신부님 후기">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://wpbeenkku-cloud.github.io/huibin-wedding/">
+<meta property="og:image" content="https://wpbeenkku-cloud.github.io/huibin-wedding/assets/og-cover.png">
+<meta property="og:image:alt" content="S웨딩 구희빈 수석실장 · Find your own color">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="구희빈 수석실장 · Find your own color">
+<meta name="twitter:description" content="S웨딩 · 7년차 서울·경기 동행 웨딩플래너 · 1:1 방문 상담 안내">
+<meta name="twitter:image" content="https://wpbeenkku-cloud.github.io/huibin-wedding/assets/og-cover.png">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="apple-touch-icon" href="assets/og-cover.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Hahmlet:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -40,6 +49,8 @@
     font-size: 15.5px;
     overflow-x: hidden;
   }
+
+  img { display: block; max-width: 100%; }
 
   .serif { font-family: "Hahmlet", "Pretendard", Georgia, serif; }
   .en-serif { font-family: "Bodoni Moda", "Hahmlet", Georgia, serif; }
@@ -96,12 +107,12 @@
 
   /* Hero */
   .hero {
-    padding: 76px 0 68px;
+    padding: 72px 0 64px;
     text-align: center;
     border-bottom: 1px solid var(--line);
   }
   @media (min-width: 720px) {
-    .hero { padding: 108px 0 92px; }
+    .hero { padding: 100px 0 88px; }
   }
 
   .swan-mark {
@@ -187,7 +198,7 @@
     font-weight: 500;
     text-decoration: none;
     cursor: pointer;
-    transition: border-color 0.15s ease, transform 0.12s ease;
+    transition: border-color 0.15s ease, transform 0.12s ease, color 0.15s ease;
   }
   .btn-ghost:hover { border-color: var(--burgundy); color: var(--burgundy); }
   .btn-ghost:active { transform: scale(0.97); }
@@ -251,14 +262,26 @@
   .about-grid {
     display: grid;
     grid-template-columns: 1fr;
-    gap: 28px;
+    gap: 32px;
   }
-  @media (min-width: 720px) {
+  @media (min-width: 760px) {
     .about-grid {
-      grid-template-columns: 1.2fr 0.8fr;
+      grid-template-columns: 0.88fr 1.12fr;
       gap: 48px;
-      align-items: start;
+      align-items: center;
     }
+  }
+  .about-photo-wrap {
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    background: var(--bg-tint);
+    aspect-ratio: 4 / 5;
+  }
+  .about-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
   }
   .about-lead {
     margin: 0 0 16px;
@@ -267,28 +290,65 @@
     color: var(--ink);
   }
   .about-text {
-    margin: 0;
+    margin: 0 0 28px;
     font-size: 15px;
     color: var(--ink-soft);
     line-height: 1.85;
   }
   .profile-facts {
     border-top: 1px solid var(--line);
-    padding-top: 16px;
+    padding-top: 14px;
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    gap: 10px;
   }
   .fact-row {
     display: flex;
     justify-content: space-between;
     gap: 12px;
-    padding-bottom: 12px;
+    padding-bottom: 10px;
     border-bottom: 1px solid var(--line);
     font-size: 14px;
   }
   .fact-label { color: var(--ink-muted); flex-shrink: 0; }
   .fact-val { color: var(--ink); font-weight: 500; text-align: right; }
+
+  /* Editorial Mood Gallery */
+  .mood-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-top: 36px;
+  }
+  @media (min-width: 640px) {
+    .mood-grid {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+  }
+  .mood-item {
+    margin: 0;
+  }
+  .mood-frame {
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    background: var(--bg-tint);
+    aspect-ratio: 4 / 3;
+  }
+  .mood-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+  }
+  .mood-frame:hover img { transform: scale(1.03); }
+  .mood-cap {
+    margin-top: 10px;
+    font-size: 12.5px;
+    color: var(--ink-muted);
+    letter-spacing: 0.02em;
+  }
 
   /* Signature Strengths */
   .strength-list { border-top: 1px solid var(--line); }
@@ -410,7 +470,7 @@
   }
   @media (min-width: 720px) {
     .consult-grid {
-      grid-template-columns: 0.85fr 1.15fr;
+      grid-template-columns: 0.88fr 1.12fr;
       gap: 44px;
       align-items: start;
     }
@@ -422,7 +482,7 @@
     padding: 24px 22px;
   }
   .info-block {
-    padding: 12px 0;
+    padding: 13px 0;
     border-bottom: 1px solid var(--line);
   }
   .info-block:first-child { padding-top: 0; }
@@ -435,7 +495,43 @@
     margin-bottom: 4px;
   }
   .info-val { font-size: 14.5px; color: var(--ink); line-height: 1.6; }
-  .info-note { font-size: 13px; color: var(--ink-soft); margin-top: 3px; }
+  .info-note { font-size: 13px; color: var(--ink-soft); margin-top: 3px; line-height: 1.55; }
+
+  .map-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 10px;
+  }
+  .mini-chip {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 32px;
+    padding: 4px 12px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: var(--white);
+    color: var(--ink);
+    font-family: "Pretendard", sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    text-decoration: none;
+    cursor: pointer;
+    transition: border-color 0.15s ease, color 0.15s ease;
+  }
+  .mini-chip:hover {
+    border-color: var(--burgundy);
+    color: var(--burgundy);
+  }
+  .addr-toast {
+    display: none;
+    margin-top: 8px;
+    font-size: 12.5px;
+    color: var(--burgundy);
+    font-weight: 600;
+  }
+  .addr-toast.show { display: block; }
 
   /* Inquiry form */
   .form-card { display: flex; flex-direction: column; gap: 14px; }
@@ -458,6 +554,13 @@
   .field textarea { min-height: 76px; resize: vertical; }
   .field input:focus,
   .field textarea:focus { border-color: var(--burgundy); }
+  .submit-guide {
+    margin: 2px 0 0;
+    font-size: 12.5px;
+    color: var(--ink-muted);
+    text-align: center;
+    line-height: 1.5;
+  }
   .copy-msg {
     display: none;
     padding: 12px 14px;
@@ -569,6 +672,9 @@
       <h2 class="sec-title serif">두 분만의 결을 찾는 시간</h2>
     </div>
     <div class="about-grid">
+      <div class="about-photo-wrap">
+        <img class="about-photo" src="assets/about-atelier.png" alt="햇살이 드는 화이트 실크 웨딩드레스 아틀리에">
+      </div>
       <div>
         <p class="about-lead serif">
           모두에게 똑같이 정해진 결혼식이 아니라,<br>
@@ -579,13 +685,13 @@
           수많은 드레스와 스튜디오, 웨딩홀 사이에서 헤매지 않으시도록 체형과 무드, 예산에 딱 맞는 조합만 차분하게 추려 드립니다.
           계약 순간보다 준비하는 모든 날이 편안하시도록 옆에서 늘 빠르게 소통하고 직접 동행할게요.
         </p>
-      </div>
-      <div class="profile-facts">
-        <div class="fact-row"><span class="fact-label">소속 · 직책</span><span class="fact-val">S웨딩 수석실장</span></div>
-        <div class="fact-row"><span class="fact-label">경력</span><span class="fact-val">7년차 동행 플래너</span></div>
-        <div class="fact-row"><span class="fact-label">전공 · 이력</span><span class="fact-val">웨딩플래너학과 · 호텔 연회 예약</span></div>
-        <div class="fact-row"><span class="fact-label">진행 지역</span><span class="fact-val">서울 · 경기 전 지역</span></div>
-        <div class="fact-row"><span class="fact-label">상담 방식</span><span class="fact-val">1:1 방문 상담 (청담)</span></div>
+        <div class="profile-facts">
+          <div class="fact-row"><span class="fact-label">소속 · 직책</span><span class="fact-val">S웨딩 수석실장</span></div>
+          <div class="fact-row"><span class="fact-label">경력</span><span class="fact-val">7년차 동행 플래너</span></div>
+          <div class="fact-row"><span class="fact-label">전공 · 이력</span><span class="fact-val">웨딩플래너학과 · 호텔 연회 예약</span></div>
+          <div class="fact-row"><span class="fact-label">진행 지역</span><span class="fact-val">서울 · 경기 전 지역</span></div>
+          <div class="fact-row"><span class="fact-label">상담 방식</span><span class="fact-val">1:1 방문 상담 (청담)</span></div>
+        </div>
       </div>
     </div>
   </section>
@@ -618,15 +724,48 @@
         <p class="st-desc">드레스 투어, 촬영·본식 가봉, 예식 당일 체크까지 현장에서 함께 보며 디테일을 꼼꼼히 챙깁니다.</p>
       </div>
     </div>
+
+    <div class="mood-grid">
+      <figure class="mood-item">
+        <div class="mood-frame">
+          <img src="assets/mood-bouquet.png" alt="화이트 카라와 라넌큘러스, 버건디 실크 리본 부케">
+        </div>
+        <figcaption class="mood-cap">신부님의 무드와 계절에 맞춘 플라워 · 부케 디렉팅</figcaption>
+      </figure>
+      <figure class="mood-item">
+        <div class="mood-frame">
+          <img src="assets/mood-detail.png" alt="아이보리 새틴 웨딩슈즈와 레이스 베일, 진주 귀걸이">
+        </div>
+        <figcaption class="mood-cap">베일부터 슈즈, 액세서리까지 섬세한 동행 셀렉</figcaption>
+      </figure>
+    </div>
   </section>
 
-  <!-- Real Reviews -->
+  <!-- Real Reviews (Newest first, 6 verified posts, even 3x2 grid) -->
   <section id="reviews">
     <div class="sec-head">
       <p class="sec-en en-serif">Reviews</p>
       <h2 class="sec-title serif">신랑 · 신부님 실제 후기</h2>
     </div>
     <div class="review-list">
+      <article class="review-card">
+        <div>
+          <div class="review-stars">★★★★★</div>
+          <span class="review-badge">Cream's Pick 님 · 2026.12</span>
+        </div>
+        <h3 class="review-title serif">웨딩플래너 장단점 및 실제 계약 후기</h3>
+        <p class="review-quote">"결혼 준비 과정에서 궁금한 점이나 고민이 생겼을 때 전문가에게 조언을 구할 수 있다는 점이 정말 든든하더라고요."</p>
+        <a class="review-link" href="https://blog.naver.com/qq3570/224529214981" target="_blank" rel="noopener noreferrer">블로그 후기 원문 보기 →</a>
+      </article>
+      <article class="review-card">
+        <div>
+          <div class="review-stars">★★★★★</div>
+          <span class="review-badge">Fly with Belle 님 · 2026.11</span>
+        </div>
+        <h3 class="review-title serif">동행 플래너 상담 및 스드메 계약 후기 (S웨딩 구희빈 플래너 최종 계약)</h3>
+        <p class="review-quote">"비교 상담 끝에 최종으로 S웨딩 구희빈 플래너님과 스드메 계약을 진행했어요."</p>
+        <a class="review-link" href="https://blog.naver.com/seongyubin/224467439085" target="_blank" rel="noopener noreferrer">블로그 후기 원문 보기 →</a>
+      </article>
       <article class="review-card">
         <div>
           <div class="review-stars">★★★★★</div>
@@ -639,20 +778,11 @@
       <article class="review-card">
         <div>
           <div class="review-stars">★★★★★</div>
-          <span class="review-badge">예비신부 msy344 님</span>
+          <span class="review-badge">모모누나 님 · 2026.01</span>
         </div>
-        <h3 class="review-title serif">[W4] 에스웨딩 플래너 상담후기 | 구희빈 플래너님 추천</h3>
-        <p class="review-quote">"아직 계약도 안 한 저에게 정말 많은 정보와 친절함을 베풀어주신 플래너님 감동이었어요."</p>
-        <a class="review-link" href="https://blog.naver.com/msy344/223840912208" target="_blank" rel="noopener noreferrer">블로그 후기 원문 보기 →</a>
-      </article>
-      <article class="review-card">
-        <div>
-          <div class="review-stars">★★★★★</div>
-          <span class="review-badge">Cream's Pick 님 · 2026.12</span>
-        </div>
-        <h3 class="review-title serif">웨딩플래너 장단점 및 실제 계약 후기</h3>
-        <p class="review-quote">"결혼 준비 과정에서 궁금한 점이나 고민이 생겼을 때 전문가에게 조언을 구할 수 있다는 점이 정말 든든하더라고요."</p>
-        <a class="review-link" href="https://blog.naver.com/qq3570/224529214981" target="_blank" rel="noopener noreferrer">블로그 후기 원문 보기 →</a>
+        <h3 class="review-title serif">W-9. 볼라르 스튜디오 B타입 촬영 후기</h3>
+        <p class="review-quote">"플래너님께서 센스 있게 헤어변형 꽃까지 선물로 챙겨 주시고, 이동 동선까지 딱 맞춰 주셔서 정말 신의 한 수였어요."</p>
+        <a class="review-link" href="https://blog.naver.com/dh_1127/224148018331" target="_blank" rel="noopener noreferrer">블로그 후기 원문 보기 →</a>
       </article>
       <article class="review-card">
         <div>
@@ -666,11 +796,11 @@
       <article class="review-card">
         <div>
           <div class="review-stars">★★★★★</div>
-          <span class="review-badge">Fly with Belle 님 · 2026.11</span>
+          <span class="review-badge">달쏘 님 · 2025.04</span>
         </div>
-        <h3 class="review-title serif">동행 플래너 상담 및 스드메 계약 후기 (S웨딩 구희빈 플래너 최종 계약)</h3>
-        <p class="review-quote">"비교 상담 끝에 최종으로 S웨딩 구희빈 플래너님과 스드메 계약을 진행했어요."</p>
-        <a class="review-link" href="https://blog.naver.com/seongyubin/224467439085" target="_blank" rel="noopener noreferrer">블로그 후기 원문 보기 →</a>
+        <h3 class="review-title serif">[W4] 에스웨딩 플래너 상담후기 | 구희빈 플래너님 추천</h3>
+        <p class="review-quote">"아직 계약도 안 한 저에게 정말 많은 정보와 친절함을 베풀어주신 플래너님 감동이었어요."</p>
+        <a class="review-link" href="https://blog.naver.com/msy344/223840912208" target="_blank" rel="noopener noreferrer">블로그 후기 원문 보기 →</a>
       </article>
     </div>
   </section>
@@ -741,6 +871,12 @@
         <div class="info-block">
           <div class="info-label">오시는 길</div>
           <div class="info-val">서울 강남구 선릉로158길 13-14<br>공서울빌딩 3층 (청담동 83-15)</div>
+          <div class="map-actions">
+            <button type="button" class="mini-chip" id="copyAddrBtn">주소 복사</button>
+            <a class="mini-chip" href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%EC%84%A0%EB%A6%89%EB%A1%9C158%EA%B8%B8%2013-14%20%EA%B3%B5%EC%84%9C%EC%9A%B8%EB%B9%8C%EB%94%A9" target="_blank" rel="noopener noreferrer">네이버지도</a>
+            <a class="mini-chip" href="https://map.kakao.com/?q=%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%EC%84%A0%EB%A6%89%EB%A1%9C158%EA%B8%B8%2013-14" target="_blank" rel="noopener noreferrer">카카오맵</a>
+          </div>
+          <div class="addr-toast" id="addrToast">주소가 복사됐어요!</div>
         </div>
         <div class="info-block">
           <div class="info-label">주차 안내</div>
@@ -748,9 +884,12 @@
           <div class="info-note">발렛비 5,000원</div>
         </div>
         <div class="info-block">
-          <div class="info-label">상담비</div>
+          <div class="info-label">상담비 · 예약 안내</div>
           <div class="info-val">30,000원</div>
-          <div class="info-note">당일 계약 시 전액 환급 · 방문 상담 전용</div>
+          <div class="info-note">
+            입금 확인 시 예약 확정 · 당일 계약 시 전액 환급<br>
+            일정 변경 · 취소 기준은 예약 안내 시 함께 전달드려요.
+          </div>
         </div>
       </div>
 
@@ -779,8 +918,9 @@
           <label for="fTime">6. 희망 상담 일시</label>
           <input id="fTime" type="text" placeholder="예: 토요일 14:00 (화~토 10/12/14/16시)">
         </div>
-        <button type="button" class="btn-primary" id="copyBtn">카톡 문의 양식 만들기 & 복사하기</button>
-        <a href="https://open.kakao.com/o/swLZ8lxh" target="_blank" rel="noopener noreferrer" class="btn-ghost" style="width:100%;">카카오톡 오픈채팅 바로 가기</a>
+        <button type="button" class="btn-primary" id="copyBtn">① 카톡 문의 양식 만들기 & 복사하기</button>
+        <p class="submit-guide">복사한 뒤 아래 버튼을 눌러 오픈채팅방에 붙여넣어 보내주세요.</p>
+        <a href="https://open.kakao.com/o/swLZ8lxh" target="_blank" rel="noopener noreferrer" class="btn-ghost" style="width:100%;">② 카카오톡 오픈채팅에 붙여넣기 →</a>
         <div class="copy-msg" id="copyMsg">양식이 복사됐어요! 카카오톡에 그대로 붙여넣어 보내주세요.</div>
         <div class="preview-box" id="previewBox"></div>
       </form>
@@ -810,6 +950,28 @@
   const copyBtn = document.getElementById("copyBtn");
   const copyMsg = document.getElementById("copyMsg");
   const previewBox = document.getElementById("previewBox");
+  const copyAddrBtn = document.getElementById("copyAddrBtn");
+  const addrToast = document.getElementById("addrToast");
+
+  async function safeCopy(text) {
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        await navigator.clipboard.writeText(text);
+        return true;
+      }
+    } catch (e) {}
+
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(ta);
+    return ok;
+  }
 
   function buildMessage() {
     const v = id => (document.getElementById(id).value || "").trim() || "(미입력)";
@@ -829,30 +991,20 @@
     const text = buildMessage();
     previewBox.textContent = text;
     previewBox.classList.add("show");
-
-    let copied = false;
-    try {
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        await navigator.clipboard.writeText(text);
-        copied = true;
-      }
-    } catch (e) {}
-
-    if (!copied) {
-      const ta = document.createElement("textarea");
-      ta.value = text;
-      ta.style.position = "fixed";
-      ta.style.opacity = "0";
-      document.body.appendChild(ta);
-      ta.select();
-      try { copied = document.execCommand("copy"); } catch (e) {}
-      document.body.removeChild(ta);
-    }
-
+    const copied = await safeCopy(text);
     copyMsg.textContent = copied
-      ? "양식이 복사됐어요! 카카오톡에 그대로 붙여넣어 보내주세요."
-      : "아래 양식을 길게 눌러 복사한 뒤 카카오톡에 보내주세요.";
+      ? "① 양식이 복사됐어요! 아래 ② 버튼을 눌러 카톡에 붙여넣어 보내주세요."
+      : "아래 양식을 길게 눌러 복사한 뒤 ② 오픈채팅에 붙여넣어 보내주세요.";
     copyMsg.classList.add("show");
+  });
+
+  copyAddrBtn.addEventListener("click", async () => {
+    const addr = "서울 강남구 선릉로158길 13-14 공서울빌딩 3층";
+    const copied = await safeCopy(addr);
+    addrToast.textContent = copied
+      ? "주소가 복사됐어요! (" + addr + ")"
+      : addr;
+    addrToast.classList.add("show");
   });
 </script>
 </body>
