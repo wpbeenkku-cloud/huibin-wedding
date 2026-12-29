@@ -127,32 +127,32 @@
     margin: 0 0 14px;
     font-style: italic;
     font-weight: 400;
-    font-size: clamp(34px, 7vw, 56px);
-    line-height: 1.15;
-    letter-spacing: -0.01em;
+    font-size: clamp(36px, 7.6vw, 60px);
+    line-height: 1.12;
+    letter-spacing: -0.015em;
     color: var(--ink);
   }
 
   .hero-divider {
-    width: 36px;
+    width: 42px;
     height: 1px;
     background: var(--burgundy);
-    margin: 22px auto;
+    margin: 24px auto;
   }
 
   .hero-name {
     margin: 0;
-    font-size: 20px;
+    font-size: 21px;
     font-weight: 500;
-    letter-spacing: 0.04em;
+    letter-spacing: 0.08em;
     color: var(--ink);
   }
 
   .hero-role {
-    margin: 8px 0 30px;
-    font-size: 14px;
+    margin: 10px 0 32px;
+    font-size: 13.5px;
     color: var(--ink-soft);
-    letter-spacing: 0.01em;
+    letter-spacing: 0.03em;
   }
 
   .hero-actions {
@@ -312,6 +312,176 @@
   }
   .fact-label { color: var(--ink-muted); flex-shrink: 0; }
   .fact-val { color: var(--ink); font-weight: 500; text-align: right; }
+
+  /* 5-Touchpoint Full Care Band */
+  .care-band {
+    margin-top: 40px;
+    padding: 28px 22px;
+    border-radius: 16px;
+    background: var(--bg-tint);
+    border: 1px solid var(--line);
+  }
+  .care-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 20px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--line);
+  }
+  .care-title {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--ink);
+  }
+  .care-sub {
+    font-size: 12.5px;
+    color: var(--burgundy);
+    font-weight: 600;
+    letter-spacing: 0.04em;
+  }
+  .care-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px 14px;
+  }
+  @media (min-width: 720px) {
+    .care-grid {
+      grid-template-columns: repeat(5, 1fr);
+      gap: 16px;
+    }
+  }
+  .care-step {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .care-no {
+    font-style: italic;
+    font-size: 14px;
+    color: var(--burgundy);
+  }
+  .care-name {
+    font-size: 14.5px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  .care-desc {
+    font-size: 12.5px;
+    color: var(--ink-soft);
+    line-height: 1.5;
+  }
+  .care-foot {
+    margin: 18px 0 0;
+    padding-top: 14px;
+    border-top: 1px dashed var(--line);
+    font-size: 13px;
+    color: var(--ink-soft);
+    line-height: 1.6;
+  }
+
+  /* FAQ Accordion */
+  .faq-list {
+    border-top: 1px solid var(--line);
+  }
+  .faq-item {
+    border-bottom: 1px solid var(--line);
+  }
+  .faq-q {
+    list-style: none;
+    cursor: pointer;
+    padding: 20px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    font-size: 15.5px;
+    font-weight: 500;
+    color: var(--ink);
+  }
+  .faq-q::-webkit-details-marker { display: none; }
+  .faq-q::after {
+    content: "+";
+    font-family: "Bodoni Moda", Georgia, serif;
+    font-size: 22px;
+    font-weight: 400;
+    color: var(--burgundy);
+    flex-shrink: 0;
+    line-height: 1;
+    transition: transform 0.2s ease;
+  }
+  .faq-item[open] .faq-q::after {
+    content: "−";
+  }
+  .faq-a {
+    margin: 0 0 22px;
+    font-size: 14.5px;
+    color: var(--ink-soft);
+    line-height: 1.78;
+    padding-right: 12px;
+  }
+
+  /* Sticky Mobile CTA */
+  .mobile-cta {
+    display: none;
+  }
+  @media (max-width: 759px) {
+    .mobile-cta {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 30;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 18px calc(10px + env(safe-area-inset-bottom));
+      background: rgba(252, 251, 250, 0.94);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-top: 1px solid var(--line);
+    }
+    .mobile-cta-meta {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.3;
+      min-width: 0;
+    }
+    .mobile-cta-en {
+      font-style: italic;
+      font-size: 12.5px;
+      color: var(--burgundy);
+    }
+    .mobile-cta-name {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .mobile-cta-btn {
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 40px;
+      padding: 8px 20px;
+      border-radius: 999px;
+      background: var(--burgundy);
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .footer-mark {
+      padding-bottom: calc(92px + env(safe-area-inset-bottom));
+    }
+  }
 
   /* Editorial Mood Gallery */
   .mood-grid {
@@ -725,6 +895,43 @@
       </div>
     </div>
 
+    <div class="care-band">
+      <div class="care-head">
+        <h3 class="care-title serif">구희빈 수석실장 · 5회 밀착 풀동행</h3>
+        <span class="care-sub">FULL ACCOMPANYING CARE</span>
+      </div>
+      <div class="care-grid">
+        <div class="care-step">
+          <span class="care-no en-serif">01</span>
+          <span class="care-name">드레스 투어</span>
+          <span class="care-desc">체형·무드별 3곳 동행 셀렉</span>
+        </div>
+        <div class="care-step">
+          <span class="care-no en-serif">02</span>
+          <span class="care-name">촬영가봉</span>
+          <span class="care-desc">카메라 기준 3~4벌 매칭</span>
+        </div>
+        <div class="care-step">
+          <span class="care-no en-serif">03</span>
+          <span class="care-name">스튜디오 촬영</span>
+          <span class="care-desc">메이크업샵 아웃 전 체크</span>
+        </div>
+        <div class="care-step">
+          <span class="care-no en-serif">04</span>
+          <span class="care-name">본식가봉</span>
+          <span class="care-desc">실물 조명 기준 최종 셀렉</span>
+        </div>
+        <div class="care-step">
+          <span class="care-no en-serif">05</span>
+          <span class="care-name">본식 당일</span>
+          <span class="care-desc">헤메샵 동행 · 최종 체크</span>
+        </div>
+      </div>
+      <p class="care-foot">
+        모든 단계는 원 단위 맞춤 견적 비교, 촬영 시안 · 가봉 · 본식 체크리스트 가이드, 1:1 빠른 소통과 함께 진행됩니다.
+      </p>
+    </div>
+
     <div class="mood-grid">
       <figure class="mood-item">
         <div class="mood-frame">
@@ -851,6 +1058,43 @@
     </div>
   </section>
 
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="sec-head">
+      <p class="sec-en en-serif">FAQ</p>
+      <h2 class="sec-title serif">자주 묻는 질문</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary class="faq-q serif">비동행 플래너와 무엇이 다른가요?</summary>
+        <p class="faq-a">
+          비동행은 일정 예약과 안내만 비대면으로 진행되지만, 저는 드레스 투어부터 촬영·본식 가봉, 메이크업샵 아웃 체크까지 5개 핵심 일정에 직접 동행합니다.
+          현장에서 조명·체형·소재를 함께 보며 고르기 때문에 선택 실패 걱정이 훨씬 줄어들어요.
+        </p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q serif">웨딩홀이나 예산이 아직 안 정해졌는데 상담받아도 되나요?</summary>
+        <p class="faq-a">
+          물론이에요. 오히려 처음 시작하실 때 함께 방향을 잡으면 불필요한 지출과 시행착오를 크게 줄일 수 있습니다.
+          원하시는 분위기나 대략적인 시기만 편하게 알려 주셔도 충분해요.
+        </p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q serif">이미 웨딩홀을 계약했는데 스드메만 진행할 수 있나요?</summary>
+        <p class="faq-a">
+          네, 가능합니다. 계약하신 웨딩홀의 조명·천고·동선 분위기에 맞춰 가장 잘 어울리는 스튜디오·드레스·메이크업 조합을 새로 추려 드립니다.
+        </p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q serif">상담비 환급 및 일정 변경 기준은 어떻게 되나요?</summary>
+        <p class="faq-a">
+          방문 상담비는 30,000원이며, 당일 계약 진행 시 전액 환급됩니다.
+          일정 변경 및 취소는 상담 3일 전까지 가능합니다.
+        </p>
+      </details>
+    </div>
+  </section>
+
   <!-- Consultation Info & Form -->
   <section id="consult">
     <div class="sec-head">
@@ -945,6 +1189,14 @@
     <div>S웨딩 구희빈 수석실장 · @wp_been_kuu</div>
   </footer>
 </main>
+
+<div class="mobile-cta" role="region" aria-label="빠른 상담 신청">
+  <div class="mobile-cta-meta">
+    <span class="mobile-cta-en en-serif">Find your own color</span>
+    <span class="mobile-cta-name">구희빈 수석실장 1:1 상담</span>
+  </div>
+  <a href="https://open.kakao.com/o/swLZ8lxh" target="_blank" rel="noopener noreferrer" class="mobile-cta-btn">오픈채팅 상담</a>
+</div>
 
 <script>
   const copyBtn = document.getElementById("copyBtn");
